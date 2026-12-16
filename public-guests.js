@@ -4,6 +4,10 @@
  * See the organizer guide (kept outside website/) for an example entry.
  */
 window.PUBLIC_GUEST_LIST = {
-  updated: '', // Optional display label, e.g. 'June 1, 2027'.
-  guests: []
+  updated: 'December 16, 2026',
+  guests: [
+    { name: "Valerie Williams", role: "Alumni", years: "1989" },
+    { name: "Jeno Millechek", role: "Alumni", years: "2020" },
+    { name: "Edward Youngs", role: "Alumni", years: "1964" }
+  ]
 };
