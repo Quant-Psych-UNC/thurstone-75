@@ -9,6 +9,6 @@ window.PUBLIC_GUEST_LIST = {
     { name: "Valerie Williams", role: "Alumni", years: "1989" },
     { name: "Jeno Millechek", role: "Alumni", years: "2020" },
     { name: "Edward Youngs", role: "Alumni", years: "1964" },
-    { name: "Katie Gates", role: "Current faculty", years: "2013" },
+    { name: "Katie Gates", role: "Current member", years: "2013" },
   ]
 };
