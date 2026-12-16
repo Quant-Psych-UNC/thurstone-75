@@ -31,7 +31,7 @@ window.EVENT_CONFIG = {
   // Paste a Dropbox FILE REQUEST link: https://www.dropbox.com/request/...
   dropboxRequestUrl: 'https://www.dropbox.com/request/eld3ljhki808flnv4qqx',
   // Optional: view-only shared link to a SEPARATE folder of approved photos.
-  photoGalleryUrl: '',
+  photoGalleryUrl: 'https://www.dropbox.com/scl/fo/65km6htrql5zuli0mhacm/AI9wVDD1QsxeDnP4q8vOeDE?rlkey=5n9b8haqm6v9wyzbhw50anybt&st=viy4rw7n&dl=0',
   // Public organizer contact address; never put a guest's email here.
   contactEmail: '',
   rsvpDeadline: ''
