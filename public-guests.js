@@ -4,7 +4,7 @@
  * See the organizer guide (kept outside website/) for an example entry.
  */
 window.PUBLIC_GUEST_LIST = {
-  updated: 'December 16, 2026',
+  updated: 'December 29, 2026',
   guests: [
     { name: "Katie Gates", role: "Current member", years: "2013" },
     { name: "Atiyah Hamilton-Barlow", role: "Alumni", years: "2019" },
